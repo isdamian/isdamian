@@ -8,15 +8,13 @@
 
 **About**
 
-I'm interested in building things for the web. I enjoy creating web interfaces, developing static applications and exploring new ideas through code.
+I enjoy creating web interfaces and developing static web applications. I like turning ideas into functional projects through code.
 
 **Interests**
 
 - Web interfaces and user experiences
 - Frontend development
 - Static web applications
-- Exploring web technologies
-- Software development and problem-solving
 
 **My approach**
 

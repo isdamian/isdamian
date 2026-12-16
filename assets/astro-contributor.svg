@@ -1,0 +1,47 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="300"
+  height="84"
+  viewBox="0 0 300 84"
+  fill="none"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Astro contributor</title>
+  <desc id="desc">Recognized contributor to the Astro project. See contributions.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 12px; }
+    .card { fill: #ffffff; stroke: #d0d7de; }
+    .logo, .title { fill: #1f2328; }
+    .title { font-size: 14px; font-weight: 600; }
+    .muted { fill: #59636e; }
+    .link { fill: #2563eb; font-weight: 500; }
+    @media (prefers-color-scheme: dark) {
+      .card { fill: #0d1117; stroke: #30363d; }
+      .logo, .title { fill: #f0f6fc; }
+      .muted { fill: #9198a1; }
+      .link { fill: #58a6ff; }
+    }
+  </style>
+  <rect class="card" x="0.5" y="0.5" width="299" height="83" rx="8"/>
+  <svg x="14" y="13" width="22" height="22" viewBox="0 0 128 128">
+    <defs>
+      <linearGradient id="flame" x1="64.7" x2="77.4" y1="119.2" y2="77.4" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#D83333"/>
+        <stop offset="1" stop-color="#F041FF"/>
+      </linearGradient>
+    </defs>
+    <path class="logo" d="
+      M16 82.4s16.5-8 33-8l12.4-38.3c.5-2 1.8-3.2 3.3-3.2 1.6 0 3 1.3 3.4 3.2l12.4 38.3c19.6 0 33 8 33 8
+      l-28-76c-.8-2.3-2.2-3.7-4-3.7H48c-1.8 0-3.1 1.4-4 3.7l-28 76Z
+    "/>
+    <path fill="url(#flame)" d="
+      M47.7 107.1c-5.5-5-7.2-15.7-4.9-23.4 4 4.9 9.6 6.4 15.4 7.3 8.9 1.3 17.6.8 25.9-3.2l2.8-1.7
+      a18 18 0 0 1-7.2 20l-5.5 3.8c-5.6 3.8-7.2 8.2-5 14.7l.2.7a14 14 0 0 1-6.6-5.6 15.8 15.8 0 0 1-2.6-8.6
+      c0-1.5 0-3-.2-4.5-.5-3.7-2.2-5.3-5.5-5.4-3.3-.1-5.9 2-6.6 5.2l-.2.7Z
+    "/>
+  </svg>
+  <text class="title" x="44" y="29">Astro contributor</text>
+  <text class="muted" x="14" y="52">Recognized contributor to the Astro project.</text>
+  <text class="link" x="14" y="70">See contributions &#8599;&#xFE0E;</text>
+</svg>

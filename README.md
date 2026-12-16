@@ -22,3 +22,11 @@ I enjoy creating web interfaces and developing static web applications. I like t
 - Understanding how things work.
 - Improving through experimentation.
 - Learning by building.
+
+---
+
+<p align="center">
+  <a href="https://astro.badg.es/contributor/isdamian/">
+    <img src="./assets/astro-contributor.svg" alt="Astro contributor">
+  </a>
+</p>
